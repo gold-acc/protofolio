@@ -1,2 +1,4 @@
 /** @type {import('next').NextConfig} */
-export default { output: 'export', images: { unoptimized: true }, trailingSlash: false};
+export default {
+  images: { unoptimized: true },
+};
